@@ -1,0 +1,420 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ================= BODY ================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: radial-gradient(circle at top, #0a0a1f, #02020a);
+    color: #ffffff;
+    overflow-x: hidden;
+}
+
+/* ================= COSMIC BACKGROUND ================= */
+.bg-glow {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background:
+        radial-gradient(circle at 20% 30%, rgba(0, 173, 181, 0.25), transparent),
+        radial-gradient(circle at 80% 70%, rgba(255, 0, 150, 0.2), transparent);
+    z-index: -1;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: rgba(0,0,0,0.6);
+    backdrop-filter: blur(12px);
+    position: sticky;
+    top: 0;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #00adb5;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    background: linear-gradient(90deg, #00adb5, #ff0099);
+    left: 0;
+    bottom: -5px;
+    transition: 0.4s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+/* ================= HERO ================= */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 80px;
+}
+
+.hero-text h1 {
+    font-size: 50px;
+    background: linear-gradient(45deg, #00adb5, #ff0099);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.hero-text p {
+    margin: 20px 0;
+    color: #ccc;
+}
+
+.hero-image img {
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    box-shadow: 0 0 40px rgba(255,0,150,0.4);
+}
+
+/* ================= BUTTON ================= */
+button {
+    padding: 12px 25px;
+    border-radius: 25px;
+    border: none;
+    background: linear-gradient(45deg, #00adb5, #ff0099);
+    color: white;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 20px rgba(255,0,150,0.6);
+}
+
+/* ================= IMAGE ================= */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    object-fit: cover;
+    transition: 0.4s;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+/* ================= CARDS ================= */
+.poem-card,
+.feature-box,
+.about-card,
+.vision-card,
+.category-card,
+.info-card {
+    background: rgba(255,255,255,0.05);
+    padding: 20px;
+    margin: 15px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    transition: 0.4s;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.poem-card:hover,
+.feature-box:hover,
+.category-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 0 30px rgba(255,0,150,0.4);
+}
+
+/* ================= GRID ================= */
+.poem-grid,
+.features-grid,
+.category-grid,
+.vision-grid,
+.info-grid {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* ================= IMAGE BANNER ================= */
+.image-banner img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+/* ================= LOGIN ================= */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-card {
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 40px rgba(255,0,150,0.4);
+}
+
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    border: none;
+}
+
+/* ================= FORM ================= */
+.form-group {
+    margin: 15px 0;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+/* ================= PARALLAX ================= */
+.parallax-section {
+    background: url('https://images.unsplash.com/photo-1446776811953-b23d57bd21aa') center/cover;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.parallax-section h2 {
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+/* ================= QUOTE ================= */
+.quote-section {
+    padding: 60px;
+    font-style: italic;
+    color: #ff9ac9;
+}
+
+/* ================= CTA ================= */
+.cta-section {
+    padding: 60px;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: rgba(0,0,0,0.7);
+}
+
+/* ================= ANIMATIONS ================= */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section {
+    animation: fadeUp 1s ease-in-out;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+    }
+
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-image img {
+        width: 100%;
+    }
+}
+
+/* HEADINGS */
+h1 {
+    text-align: center;
+    margin: 30px 0 10px;
+    font-size: 36px;
+}
+
+h2 {
+    text-align: center;
+    margin: 20px 0;
+}
+
+/* HEADER TEXT */
+header p {
+    text-align: center;
+    color: #cccccc;
+    margin-bottom: 20px;
+}
+
+/* INPUTS, SELECT, TEXTAREA */
+input, select, textarea {
+    width: 80%;
+    max-width: 400px;
+    padding: 10px;
+    margin: 10px auto;
+    display: block;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    background: #00adb5;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    display: block;
+    margin: 10px auto;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #007f86;
+}
+
+/* SECTIONS */
+section {
+    padding: 20px;
+    text-align: center;
+}
+
+/* POEM CONTAINERS */
+#poemContainer,
+#featuredPoems,
+#timelineContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* POEM CARD */
+.poem-card {
+    background: rgba(255, 255, 255, 0.05);
+    margin: 15px;
+    padding: 15px;
+    width: 260px;
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    transition: 0.3s;
+}
+
+.poem-card:hover {
+    transform: translateY(-5px) scale(1.03);
+}
+
+/* FORM */
+form {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* TEXTAREA HEIGHT */
+textarea {
+    height: 120px;
+}
+
+/* FOOTER (OPTIONAL) */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #aaa;
+}
+
+/* ========================= */
+/* 🔐 LOGIN SECTION STYLING */
+/* ========================= */
+
+#loginSection {
+    width: 300px;
+    margin: 120px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    text-align: center;
+    box-shadow: 0 0 20px rgba(0, 173, 181, 0.3);
+}
+
+#loginSection h2 {
+    margin-bottom: 15px;
+}
+
+#loginSection input {
+    width: 100%;
+}
+
+/* ========================= */
+/* RESPONSIVE DESIGN */
+/* ========================= */
+
+@media (max-width: 600px) {
+
+    nav {
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .poem-card {
+        width: 90%;
+    }
+
+    #loginSection {
+        width: 90%;
+    }
+}

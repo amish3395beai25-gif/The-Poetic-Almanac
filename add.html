@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Write | The Poetic Almanac</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BACKGROUND -->
+<div class="bg-glow"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">🌙 Almanac</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="almanac.html">Almanac</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="add.html">Write</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="page-hero">
+    <h1>✍️ Write Your Poem</h1>
+    <p>Turn your emotions into words and let them live forever.</p>
+</section>
+
+<!-- IMAGE BANNER -->
+<section class="image-banner">
+    <img src="https://images.unsplash.com/photo-1491841550275-ad7854e35ca6">
+</section>
+
+<!-- FORM SECTION -->
+<section class="form-section">
+
+    <h2>Create a New Poem</h2>
+
+    <form id="poemForm" class="poem-form">
+
+        <!-- TITLE -->
+        <div class="form-group">
+            <label>Poem Title</label>
+            <input type="text" id="title" placeholder="Enter poem title" required>
+        </div>
+
+        <!-- CATEGORY -->
+        <div class="form-group">
+            <label>Category</label>
+            <select id="category">
+                <option value="love">Love</option>
+                <option value="cosmos">Cosmos</option>
+                <option value="longing">Longing</option>
+            </select>
+        </div>
+
+        <!-- CONTENT -->
+        <div class="form-group">
+            <label>Your Words</label>
+            <textarea id="content" placeholder="Write your poem here..." required></textarea>
+        </div>
+
+        <!-- BUTTON -->
+        <button type="submit">Publish Poem</button>
+
+    </form>
+
+</section>
+
+<!-- WRITING TIPS -->
+<section class="tips-section">
+
+    <h2>🌟 Writing Tips</h2>
+
+    <div class="tips-grid">
+
+        <div class="tip-card">
+            <h3>Be Authentic</h3>
+            <p>Write what you truly feel, not what sounds perfect.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>Use Imagery</h3>
+            <p>Create visuals through your words and metaphors.</p>
+        </div>
+
+        <div class="tip-card">
+            <h3>Keep It Simple</h3>
+            <p>Powerful poetry often comes from simple expressions.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PREVIEW SECTION -->
+<section class="preview-section">
+
+    <h2>Live Preview</h2>
+
+    <div class="preview-box">
+        <h3 id="previewTitle">Your Title</h3>
+        <p id="previewContent">Your poem will appear here...</p>
+    </div>
+
+</section>
+
+<!-- FEATURE SECTION -->
+<section class="features-section">
+
+    <h2>Why Write Here?</h2>
+
+    <div class="features-grid">
+
+        <div class="feature-box">
+            <h3>✍️ Easy Writing</h3>
+            <p>Simple interface to express freely.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>💾 Saved Automatically</h3>
+            <p>Poems stored using localStorage.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>🌍 Share Your Voice</h3>
+            <p>Your words become part of a larger collection.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <h2>Explore Your Work</h2>
+    <p>See your poem appear in the collection instantly.</p>
+    <button onclick="window.location.href='explore.html'">View Poems</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 The Poetic Almanac</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

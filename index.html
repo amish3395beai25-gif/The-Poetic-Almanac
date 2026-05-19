@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Poetic Almanac</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BACKGROUND EFFECT -->
+<div class="bg-glow"></div>
+
+<!-- ================= LOGIN SECTION ================= -->
+<div id="loginSection" class="login-container">
+    <div class="login-card">
+        <h1>🌙 The Poetic Almanac</h1>
+        <p>Where words meet the cosmos</p>
+
+        <div class="login-fields">
+            <input type="text" id="username" placeholder="Enter Username">
+            <input type="password" id="password" placeholder="Enter Password">
+        </div>
+
+        <button onclick="login()">Enter the Universe</button>
+    </div>
+</div>
+
+<!-- ================= MAIN CONTENT ================= -->
+<div id="mainContent" style="display: none;">
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">🌙 Almanac</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="almanac.html">Almanac</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="add.html">Write</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <div class="hero-content">
+        <h1>The Poetic Almanac</h1>
+        <p>
+            A digital constellation of poetry where every emotion is archived,
+            every word is illuminated, and every story is eternal.
+        </p>
+        <button onclick="scrollToPoems()">Explore Now</button>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+    </div>
+</section>
+
+<!-- ABOUT SECTION -->
+<section class="about-section">
+    <h2>About the Platform</h2>
+    <p>
+        The Poetic Almanac is a space designed to preserve poetry beyond fleeting moments.
+        It transforms writing into a structured and immersive experience where
+        readers can explore emotions through time, themes, and artistic expression.
+    </p>
+
+    <div class="about-grid">
+        <div class="about-card">
+            <h3>🌌 Cosmic Themes</h3>
+            <p>Explore poetry through celestial inspiration.</p>
+        </div>
+
+        <div class="about-card">
+            <h3>📅 Timeline</h3>
+            <p>Navigate poems based on time and memory.</p>
+        </div>
+
+        <div class="about-card">
+            <h3>🎭 Emotions</h3>
+            <p>Filter poetry by human emotions and depth.</p>
+        </div>
+
+        <div class="about-card">
+            <h3>🖋 Expression</h3>
+            <p>Write and contribute your own poetic voice.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FEATURED POEMS -->
+<section class="featured-section" id="poemsSection">
+    <h2>Featured Poems</h2>
+
+    <div class="poem-grid" id="featuredPoems">
+        <!-- JS inserts -->
+    </div>
+</section>
+
+<!-- SERVICES / FEATURES -->
+<section class="features-section">
+    <h2>What Makes Us Unique</h2>
+
+    <div class="features-grid">
+
+        <div class="feature-box">
+            <h3>Interactive UI</h3>
+            <p>Engaging animations and modern design.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Search & Filter</h3>
+            <p>Find poems by themes, emotions, and keywords.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Dynamic Content</h3>
+            <p>JavaScript-driven content rendering.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Persistent Storage</h3>
+            <p>Data saved using localStorage.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Responsive Design</h3>
+            <p>Works seamlessly across devices.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>Minimal Aesthetic</h3>
+            <p>Clean and distraction-free reading experience.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- TESTIMONIAL SECTION -->
+<section class="testimonial-section">
+    <h2>Voices of Readers</h2>
+
+    <div class="testimonial">
+        <p>“This platform feels like reading poetry among the stars.”</p>
+        <span>- Anonymous</span>
+    </div>
+
+    <div class="testimonial">
+        <p>“A beautiful fusion of technology and literature.”</p>
+        <span>- Reader</span>
+    </div>
+
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta-section">
+    <h2>Start Your Journey</h2>
+    <p>Write, explore, and feel poetry like never before.</p>
+    <button onclick="window.location.href='add.html'">Write a Poem</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 The Poetic Almanac</p>
+</footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

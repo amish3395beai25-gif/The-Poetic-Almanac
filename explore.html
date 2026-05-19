@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore | The Poetic Almanac</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BACKGROUND -->
+<div class="bg-glow"></div>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">🌙 Almanac</div>
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="almanac.html">Almanac</a></li>
+        <li><a href="explore.html">Explore</a></li>
+        <li><a href="add.html">Write</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<section class="page-hero">
+    <h1>🔍 Explore the Universe of Poetry</h1>
+    <p>Search, filter, and discover emotions across dimensions.</p>
+</section>
+
+<!-- IMAGE BANNER -->
+<section class="image-banner">
+    <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+</section>
+
+<!-- SEARCH + FILTER SECTION -->
+<section class="search-section">
+
+    <h2>Find Your Emotion</h2>
+
+    <div class="search-controls">
+        <input type="text" id="searchInput" placeholder="Search poems by title...">
+
+        <select id="filterCategory">
+            <option value="all">All Categories</option>
+            <option value="love">Love</option>
+            <option value="cosmos">Cosmos</option>
+            <option value="longing">Longing</option>
+        </select>
+    </div>
+
+</section>
+
+<!-- POEM GRID -->
+<section class="explore-section">
+    <h2>📜 Poetry Collection</h2>
+
+    <div id="poemContainer" class="poem-grid">
+        <!-- JS inserts poems -->
+    </div>
+</section>
+
+<!-- CATEGORY CARDS -->
+<section class="category-section">
+
+    <h2>Explore by Themes</h2>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1495567720989-cebdbdd97913">
+            <h3>Love</h3>
+            <p>Poetry of passion, affection, and longing hearts.</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa">
+            <h3>Cosmos</h3>
+            <p>Celestial thoughts, stars, and infinite universes.</p>
+        </div>
+
+        <div class="category-card">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e">
+            <h3>Longing</h3>
+            <p>Feelings of absence, waiting, and silent pain.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FEATURE HIGHLIGHT -->
+<section class="highlight-section">
+
+    <h2>Why Explore Matters</h2>
+
+    <div class="highlight-grid">
+
+        <div class="highlight-box">
+            <h3>🔍 Smart Search</h3>
+            <p>Quickly find poems using keywords.</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>🎯 Filter System</h3>
+            <p>Sort poetry by themes and emotions.</p>
+        </div>
+
+        <div class="highlight-box">
+            <h3>⚡ Dynamic Content</h3>
+            <p>Real-time updates using JavaScript.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- PARALLAX STYLE SECTION -->
+<section class="parallax-section">
+    <h2>“Somewhere, a poem is waiting for you.”</h2>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <h2>Write Your Own Story</h2>
+    <p>Become a part of this poetic universe.</p>
+    <button onclick="window.location.href='add.html'">Write a Poem</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>© 2026 The Poetic Almanac</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
