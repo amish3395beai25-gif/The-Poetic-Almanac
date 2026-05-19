@@ -2,6 +2,9 @@
 
 A literature-inspired front-end web project that blends poetry, aesthetics, and modern web development into an immersive digital experience.
 
+Live Frontend Demo:
+https://the-poetic-almanac.vercel.app
+
 ## Overview
 
 The Poetic Almanac is a creative front-end engineering project designed to present poetry and artistic expression through an elegant and interactive user interface. The project focuses on combining modern web technologies with literary storytelling to create a visually engaging and emotionally immersive platform.
